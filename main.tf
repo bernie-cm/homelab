@@ -12,7 +12,7 @@ provider "proxmox" {
     insecure    = true
 }
 
-resource "proxmox_virtual_envronment_vm" "dns01" {
+resource "proxmox_virtual_environment_vm" "dns01" {
     name        = "dns01"
     node_name   = "pve"
     clone   { vm_id = 9000 }
