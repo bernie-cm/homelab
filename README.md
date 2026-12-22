@@ -5,3 +5,6 @@ Notes and files for my homelab
 ### 2026-12-22
 - Got `dns01` working now as my new DNS server for the cluster and homelab network.
 - `dns01` is running Rocky Linux 10, and the DNS service is **BIND**.
+- Changed homelab router settings to hand out `dns01` as the main DNS server in the lab network.
+- Things that I wanted to do but didn't get time to get round to: finalise the OpenTofu automated deployment. I still need to figure out how to stabilise the cloud image VM template creation.
+- Installed Uptime Kuma as an LXC container for monitoring the availability of my services.
