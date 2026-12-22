@@ -17,7 +17,7 @@ resource "proxmox_virtual_environment_vm" "dns01" {
     node_name   = "pve"
     clone   { vm_id = 9000 }
     cpu     { cores = 1 }
-    memory  { dedicated = 1024 }
+    memory  { dedicated = 2048 }
 
     initialization {
         ip_config {
@@ -26,6 +26,7 @@ resource "proxmox_virtual_environment_vm" "dns01" {
                 gateway = "10.10.10.1"
             }
         }
+
         user_account {
             username    = "admin"
             keys        = [file("~/.ssh/id_ed25519.pub")] # OpenTofu file function reads the contents of the local file
