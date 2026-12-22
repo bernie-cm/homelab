@@ -7,7 +7,7 @@ terraform {
 variable "pve_token" { sensitive = true }
 
 provider "proxmox" {
-    endpoint    = "https://10.10.10.5:8006"
+    endpoint    = "https://100.116.30.22:8006"
     api_token   = var.pve_token
     insecure    = true
 }
